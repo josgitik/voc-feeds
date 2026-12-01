@@ -28,6 +28,20 @@
  },
  "items": [
   {
+   "vendor": "Palo Alto",
+   "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-114938",
+   "published": "2026-12-01T22:30:00+00:00",
+   "summary": "",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "severity": "Critical",
+   "cvss": null,
+   "thirdParty": true,
+   "firstSeen": "2026-11-20T01:30:18.621752+00:00"
+  },
+  {
    "vendor": "Cisco",
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
@@ -217,20 +231,6 @@
    "thirdParty": false,
    "detailFetched": true,
    "firstSeen": "2026-11-05T19:57:22.362286+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-114938",
-   "published": "2026-11-20T17:00:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "severity": "Critical",
-   "cvss": null,
-   "thirdParty": true,
-   "firstSeen": "2026-11-20T01:30:18.621752+00:00"
   },
   {
    "vendor": "Fortinet",
@@ -2793,5 +2793,5 @@
    "firstSeen": "2026-11-05T19:57:24.475019+00:00"
   }
  ],
- "generatedAt": "2026-12-01T21:18:31.677229+00:00"
+ "generatedAt": "2026-12-01T23:58:46.206727+00:00"
 }
