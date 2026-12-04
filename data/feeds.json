@@ -2092,7 +2092,7 @@
    "title": "Double free in signal handler",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
    "published": "2026-10-13T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 2.1 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Revised on 2026-10-13 00:00:00",
+   "summary": "CVSSv3 Score: 2.1 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Revised on 2026-12-04 00:00:00",
    "cves": [],
    "severity": null,
    "cvss": 2.1,
@@ -2793,5 +2793,5 @@
    "firstSeen": "2026-11-05T19:57:24.475019+00:00"
   }
  ],
- "generatedAt": "2026-12-03T21:18:38.013712+00:00"
+ "generatedAt": "2026-12-04T10:26:40.187282+00:00"
 }
