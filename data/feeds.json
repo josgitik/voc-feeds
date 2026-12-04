@@ -29,6 +29,30 @@
  "items": [
   {
    "vendor": "Cisco",
+   "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-12-04T17:26:50+00:00",
+   "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the&nbsp; Details section of this advisory.&nbsp; For additional information on these vulnerabilities in ClamAV, see the&nbsp; ClamAV blog . Cisco has released software updates that address these vulnerabilities in affected Cisco platforms. There are no workarounds that address these vulnerabilities. Notes: The Security Impact Rating (SIR) for these v",
+   "cves": [
+    "CVE-2026-76411",
+    "CVE-2026-76414",
+    "CVE-2026-76415",
+    "CVE-2026-76416",
+    "CVE-2026-76417",
+    "CVE-2026-76421",
+    "CVE-2026-76422",
+    "CVE-2026-76430",
+    "CVE-2026-76515",
+    "CVE-2026-76516"
+   ],
+   "severity": null,
+   "cvss": 7.5,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-11-18T16:22:59.271833+00:00"
+  },
+  {
+   "vendor": "Cisco",
    "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
    "published": "2026-12-03T20:23:42+00:00",
@@ -207,30 +231,6 @@
    "thirdParty": false,
    "detailFetched": true,
    "firstSeen": "2026-11-25T01:42:34.996598+00:00"
-  },
-  {
-   "vendor": "Cisco",
-   "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-11-24T13:44:57+00:00",
-   "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the&nbsp; Details &nbsp;section of this advisory. For additional information on these vulnerabilities in ClamAV, see the&nbsp; ClamAV blog . Cisco has released software updates that address these vulnerabilities in affected Cisco platforms. There are no workarounds that address these vulnerabilities. Notes: The Security Impact Rating (SIR) for these v",
-   "cves": [
-    "CVE-2026-76411",
-    "CVE-2026-76414",
-    "CVE-2026-76415",
-    "CVE-2026-76416",
-    "CVE-2026-76417",
-    "CVE-2026-76421",
-    "CVE-2026-76422",
-    "CVE-2026-76430",
-    "CVE-2026-76515",
-    "CVE-2026-76516"
-   ],
-   "severity": null,
-   "cvss": 7.5,
-   "thirdParty": false,
-   "detailFetched": true,
-   "firstSeen": "2026-11-18T16:22:59.271833+00:00"
   },
   {
    "vendor": "Cisco",
@@ -2793,5 +2793,5 @@
    "firstSeen": "2026-11-05T19:57:24.475019+00:00"
   }
  ],
- "generatedAt": "2026-12-04T10:26:40.187282+00:00"
+ "generatedAt": "2026-12-04T18:16:44.400188+00:00"
 }
