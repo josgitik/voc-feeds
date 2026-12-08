@@ -2644,22 +2644,7 @@
    "cvss": null,
    "thirdParty": false,
    "firstSeen": "2026-11-05T22:02:31.569989+00:00"
-  },
-  {
-   "vendor": "Ivanti",
-   "title": "September 2026 Security Update",
-   "link": "https://www.ivanti.com/blog/september-2026-security-update",
-   "published": "2026-09-08T14:28:03+00:00",
-   "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues––including integrating advanced LLMs into our Engineering and product security to enhance the capabilities of our teams and identify vulnerabilities that traditional tools have previously missed. Our philosophy is simple: discovering and communicating vu",
-   "cves": [
-    "CVE-2026-18851",
-    "CVE-2026-83527"
-   ],
-   "severity": null,
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:27.649477+00:00"
   }
  ],
- "generatedAt": "2026-12-07T11:44:38.761216+00:00"
+ "generatedAt": "2026-12-08T02:16:25.520755+00:00"
 }
