@@ -29,6 +29,41 @@
  "items": [
   {
    "vendor": "Cisco",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-12-08T19:25:19+00:00",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX r",
+   "cves": [
+    "CVE-2026-113425",
+    "CVE-2026-121810",
+    "CVE-2026-123007",
+    "CVE-2026-123633",
+    "CVE-2026-123634"
+   ],
+   "severity": null,
+   "cvss": null,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-11-20T21:09:01.279263+00:00"
+  },
+  {
+   "vendor": "Ivanti",
+   "title": "December 2026 Security Update",
+   "link": "https://www.ivanti.com/blog/december-2026-security-update",
+   "published": "2026-12-08T15:11:59+00:00",
+   "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues––including integrating advanced LLMs into our Engineering and product security to enhance the capabilities of our teams and identify vulnerabilities that traditional tools have previously missed. Our philosophy is simple: discovering and communicating vu",
+   "cves": [
+    "CVE-2026-141275",
+    "CVE-2026-142393"
+   ],
+   "severity": null,
+   "cvss": null,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-12-09T00:49:43.878213+00:00"
+  },
+  {
+   "vendor": "Cisco",
    "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
    "published": "2026-12-04T21:28:40+00:00",
@@ -81,25 +116,6 @@
    "thirdParty": false,
    "detailFetched": true,
    "firstSeen": "2026-11-05T19:57:22.362224+00:00"
-  },
-  {
-   "vendor": "Cisco",
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-12-03T18:55:35+00:00",
-   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp;&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: N",
-   "cves": [
-    "CVE-2026-113425",
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "severity": null,
-   "cvss": null,
-   "thirdParty": false,
-   "detailFetched": true,
-   "firstSeen": "2026-11-20T21:09:01.279263+00:00"
   },
   {
    "vendor": "Cisco",
@@ -2574,77 +2590,7 @@
    "cvss": null,
    "thirdParty": false,
    "firstSeen": "2026-11-05T19:57:20.301672+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0308 PAN-OS: Stored Cross-Site Scripting (XSS) Vulnerability in the Web Interface (Severity: LOW)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0308",
-   "published": "2026-09-09T16:00:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0308"
-   ],
-   "severity": "Low",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301674+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0304 Cortex XDR Broker VM: Privilege Escalation Vulnerability (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0304",
-   "published": "2026-09-09T16:00:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0304"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301675+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0305 Prisma Access Agent: Information Disclosure Vulnerability on Linux (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0305",
-   "published": "2026-09-09T16:00:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0305"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301677+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0310 PAN-OS: Buffer Overflow Vulnerability via XML Processing (Severity: HIGH)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0310",
-   "published": "2026-09-09T16:00:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0310"
-   ],
-   "severity": "High",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T21:06:53.791177+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0309 PAN-OS: Authenticated Command Injection in CLI with Luna HSM Configuration (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0309",
-   "published": "2026-09-09T16:00:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0309"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T22:02:31.569989+00:00"
   }
  ],
- "generatedAt": "2026-12-08T02:16:25.520755+00:00"
+ "generatedAt": "2026-12-09T00:49:44.119862+00:00"
 }
