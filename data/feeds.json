@@ -28,6 +28,62 @@
  },
  "items": [
   {
+   "vendor": "Cisco",
+   "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+   "published": "2026-12-10T19:15:00+00:00",
+   "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software Secure Firewall Threat Defense (FTD) Software To remediate vulnerabilities to be disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software indicated in the advisories. For more information about changes in Cisco PSIRT vulnerability disclosure, see Strengthening the Foundation",
+   "cves": [],
+   "severity": null,
+   "cvss": null,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-12-10T19:55:48.664349+00:00"
+  },
+  {
+   "vendor": "Palo Alto",
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "published": "2026-12-10T17:30:00+00:00",
+   "summary": "",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "severity": "High",
+   "cvss": null,
+   "thirdParty": false,
+   "firstSeen": "2026-12-10T04:17:07.649399+00:00"
+  },
+  {
+   "vendor": "Palo Alto",
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "published": "2026-12-10T17:30:00+00:00",
+   "summary": "",
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "severity": "Medium",
+   "cvss": null,
+   "thirdParty": false,
+   "firstSeen": "2026-12-10T04:17:07.649410+00:00"
+  },
+  {
+   "vendor": "Fortinet",
+   "title": "Out-of-bound write",
+   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
+   "published": "2026-12-10T07:00:00+00:00",
+   "summary": "CVSSv3 Score: 7.7 An Out-of-bounds Write vulnerability [CWE-787] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests. Revised on 2026-12-10 00:00:00",
+   "cves": [
+    "CVE-2026-142384"
+   ],
+   "severity": "High",
+   "cvss": 7.7,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-12-10T19:55:49.831415+00:00"
+  },
+  {
    "vendor": "Palo Alto",
    "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0335",
@@ -54,20 +110,6 @@
    "cvss": null,
    "thirdParty": false,
    "firstSeen": "2026-12-10T04:17:07.649397+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "published": "2026-12-09T22:20:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "severity": "High",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-12-10T04:17:07.649399+00:00"
   },
   {
    "vendor": "Palo Alto",
@@ -195,20 +237,6 @@
   },
   {
    "vendor": "Palo Alto",
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "published": "2026-12-09T22:20:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0343"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-12-10T04:17:07.649410+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
    "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0341",
    "published": "2026-12-09T22:20:00+00:00",
@@ -240,7 +268,7 @@
    "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
    "published": "2026-12-09T18:24:24+00:00",
-   "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x.&nbsp; These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release .&nbsp; The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp; CVE-2026-111497 - Brotli decoder out-of-bounds wr",
+   "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release .&nbsp; The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory:&nbsp; CVE-2026-111497 - Brotli decoder out-of-bounds write; p",
    "cves": [
     "CVE-2026-105482",
     "CVE-2026-105483",
@@ -302,7 +330,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization in httpd",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
    "published": "2026-12-09T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-09 00:00:00",
+   "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-10 00:00:00",
    "cves": [
     "CVE-2026-149134"
    ],
@@ -377,7 +405,7 @@
    "title": "Incorrect comparison in clusterd",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
    "published": "2026-12-09T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability [CWE-697] in FortiManager,FortiAnalyzer,FortiManager Cloud,FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests. Revised on 2026-12-09 00:00:00",
+   "summary": "CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability [CWE-697] in FortiManager,FortiAnalyzer,FortiManager Cloud,FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests.Note that FortiManager and FortiManager Cloud are impacted only if FAZ features are enabled (faz-status set to enable) Revised on 2026-12-10 00:00:00",
    "cves": [
     "CVE-2026-149135"
    ],
@@ -392,7 +420,7 @@
    "title": "Missing release of memory after effective lifetime in iked",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
    "published": "2026-12-09T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 7.5 A Missing Release of Memory after Effective Lifetime[CWE-401] vulnerability in FortiOS may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests. Revised on 2026-12-09 00:00:00",
+   "summary": "CVSSv3 Score: 7.5 A Missing Release of Memory after Effective Lifetime[CWE-401] vulnerability in FortiOS may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests, if IKE-over-TLS is enabled (disabled by default) Revised on 2026-12-10 00:00:00",
    "cves": [
     "CVE-2026-149133"
    ],
@@ -3070,5 +3098,5 @@
    "firstSeen": "2026-11-05T19:57:20.301672+00:00"
   }
  ],
- "generatedAt": "2026-12-10T04:17:14.347734+00:00"
+ "generatedAt": "2026-12-10T19:55:50.158293+00:00"
 }
