@@ -29,6 +29,35 @@
  "items": [
   {
    "vendor": "Cisco",
+   "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+   "published": "2026-12-10T22:30:25+00:00",
+   "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco IOS XE Software startup configuration. An attacker could exploit this vulnerability by polling an a",
+   "cves": [
+    "CVE-2025-20151"
+   ],
+   "severity": null,
+   "cvss": 4.3,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-12-11T10:22:26.235892+00:00"
+  },
+  {
+   "vendor": "Palo Alto",
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "published": "2026-12-10T20:20:00+00:00",
+   "summary": "",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "severity": "High",
+   "cvss": null,
+   "thirdParty": false,
+   "firstSeen": "2026-12-10T04:17:07.649399+00:00"
+  },
+  {
+   "vendor": "Cisco",
    "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
    "published": "2026-12-10T19:15:00+00:00",
@@ -39,20 +68,6 @@
    "thirdParty": false,
    "detailFetched": true,
    "firstSeen": "2026-12-10T19:55:48.664349+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "published": "2026-12-10T17:30:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "severity": "High",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-12-10T04:17:07.649399+00:00"
   },
   {
    "vendor": "Palo Alto",
@@ -405,7 +420,7 @@
    "title": "Incorrect comparison in clusterd",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
    "published": "2026-12-09T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability [CWE-697] in FortiManager,FortiAnalyzer,FortiManager Cloud,FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests.Note that FortiManager and FortiManager Cloud are impacted only if FAZ features are enabled (faz-status set to enable) Revised on 2026-12-10 00:00:00",
+   "summary": "CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability [CWE-697] in FortiManager, FortiAnalyzer, FortiManager Cloud, FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests.Note that FortiManager and FortiManager Cloud are impacted only if FAZ features are enabled (faz-status set to enable). Revised on 2026-12-10 00:00:00",
    "cves": [
     "CVE-2026-149135"
    ],
@@ -3026,77 +3041,7 @@
    "cvss": null,
    "thirdParty": false,
    "firstSeen": "2026-11-05T19:57:22.362330+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0295 GlobalProtect App: Local Privilege Escalation via Race Condition on macOS (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0295",
-   "published": "2026-09-12T00:30:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0295"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301665+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0299 GlobalProtect App: Local Privilege Escalation Vulnerabilities (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0299",
-   "published": "2026-09-12T00:30:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0299"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301667+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0298 GlobalProtect App: Code Execution Vulnerability in Windows Pre-Logon Access Provider (PLAP) (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0298",
-   "published": "2026-09-12T00:30:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0298"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301668+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0297 GlobalProtect App: Buffer Overflow Vulnerability during UDP Tunnel Handshake (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0297",
-   "published": "2026-09-12T00:30:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0297"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301670+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-0296 GlobalProtect App: Improper Certificate Validation Bypass Vulnerability (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0296",
-   "published": "2026-09-12T00:30:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0296"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:20.301672+00:00"
   }
  ],
- "generatedAt": "2026-12-10T19:55:50.158293+00:00"
+ "generatedAt": "2026-12-11T10:22:27.580216+00:00"
 }
