@@ -31,7 +31,7 @@
    "vendor": "Palo Alto",
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "published": "2026-12-11T23:45:00+00:00",
+   "published": "2026-12-14T04:45:00+00:00",
    "summary": "",
    "cves": [
     "CVE-2026-0342"
@@ -45,7 +45,7 @@
    "vendor": "Palo Alto",
    "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "published": "2026-12-11T23:45:00+00:00",
+   "published": "2026-12-14T04:45:00+00:00",
    "summary": "",
    "cves": [
     "CVE-2026-0343"
@@ -496,7 +496,7 @@
    "title": "Path confusion vulnerability in GUI",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
    "published": "2026-12-09T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00",
+   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-14 00:00:00",
    "cves": [
     "CVE-2026-142383"
    ],
@@ -3043,5 +3043,5 @@
    "firstSeen": "2026-11-05T19:57:22.362330+00:00"
   }
  ],
- "generatedAt": "2026-12-12T04:19:24.727217+00:00"
+ "generatedAt": "2026-12-14T15:48:14.875981+00:00"
 }
