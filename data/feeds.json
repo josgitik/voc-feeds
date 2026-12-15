@@ -28,6 +28,40 @@
  },
  "items": [
   {
+   "vendor": "Cisco",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "published": "2026-12-14T18:58:44+00:00",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX r",
+   "cves": [
+    "CVE-2026-113425",
+    "CVE-2026-121810",
+    "CVE-2026-123007",
+    "CVE-2026-123633",
+    "CVE-2026-123634"
+   ],
+   "severity": null,
+   "cvss": null,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-11-20T21:09:01.279263+00:00"
+  },
+  {
+   "vendor": "Fortinet",
+   "title": "SSHole password authentication bypass (CVE-2026-123158)",
+   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+   "published": "2026-12-14T07:00:00+00:00",
+   "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux. Revised on 2026-12-14 00:00:00",
+   "cves": [
+    "CVE-2026-123158"
+   ],
+   "severity": "High",
+   "cvss": 8.1,
+   "thirdParty": false,
+   "detailFetched": true,
+   "firstSeen": "2026-12-15T12:47:30.334123+00:00"
+  },
+  {
    "vendor": "Palo Alto",
    "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
@@ -330,7 +364,7 @@
    "title": "Authentication bypass in administrative interface",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
    "published": "2026-12-09T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: \"diagnose system filesystem list tmp\" Revised on 2026-12-09 00:00:00",
+   "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise: IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bak\"a\" at the beginning of this IoC is related to a malicious admin account with name \"a\"If customer has a legitimate admin XXX on the device then the following file can be pres",
    "cves": [
     "CVE-2026-147577"
    ],
@@ -565,25 +599,6 @@
    "thirdParty": false,
    "detailFetched": true,
    "firstSeen": "2026-12-10T04:17:13.927213+00:00"
-  },
-  {
-   "vendor": "Cisco",
-   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "published": "2026-12-08T19:25:19+00:00",
-   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX r",
-   "cves": [
-    "CVE-2026-113425",
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "severity": null,
-   "cvss": null,
-   "thirdParty": false,
-   "detailFetched": true,
-   "firstSeen": "2026-11-20T21:09:01.279263+00:00"
   },
   {
    "vendor": "Ivanti",
@@ -3043,5 +3058,5 @@
    "firstSeen": "2026-11-05T19:57:22.362330+00:00"
   }
  ],
- "generatedAt": "2026-12-14T15:48:14.875981+00:00"
+ "generatedAt": "2026-12-15T12:47:30.743514+00:00"
 }
