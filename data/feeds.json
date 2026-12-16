@@ -28,6 +28,20 @@
  },
  "items": [
   {
+   "vendor": "Palo Alto",
+   "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0337",
+   "published": "2026-12-15T22:45:00+00:00",
+   "summary": "",
+   "cves": [
+    "CVE-2026-0337"
+   ],
+   "severity": "Medium",
+   "cvss": null,
+   "thirdParty": false,
+   "firstSeen": "2026-12-10T04:17:07.649404+00:00"
+  },
+  {
    "vendor": "Cisco",
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
@@ -230,20 +244,6 @@
   },
   {
    "vendor": "Palo Alto",
-   "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0337",
-   "published": "2026-12-09T22:20:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-0337"
-   ],
-   "severity": "Medium",
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-12-10T04:17:07.649404+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
    "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
    "link": "https://security.paloaltonetworks.com/CVE-2026-0333",
    "published": "2026-12-09T22:20:00+00:00",
@@ -379,7 +379,7 @@
    "title": "Concurrent execution using shared resource with improper synchronization in httpd",
    "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
    "published": "2026-12-09T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-10 00:00:00",
+   "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-15 00:00:00",
    "cves": [
     "CVE-2026-149134"
    ],
@@ -3058,5 +3058,5 @@
    "firstSeen": "2026-11-05T19:57:22.362330+00:00"
   }
  ],
- "generatedAt": "2026-12-15T12:47:30.743514+00:00"
+ "generatedAt": "2026-12-16T06:38:53.279528+00:00"
 }
