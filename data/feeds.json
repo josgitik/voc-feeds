@@ -3100,21 +3100,7 @@
    "cvss": null,
    "thirdParty": false,
    "firstSeen": "2026-11-05T19:57:22.362325+00:00"
-  },
-  {
-   "vendor": "Cisco",
-   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Denial of Service Vulnerability",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftdvirtual-dos-MuenGnYR?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Denial%20of%20Service%20Vulnerability%26vs_k=1",
-   "published": "2026-09-23T13:26:33+00:00",
-   "summary": "Update for September 16, 2026: The original 1.0 version of this advisory was specific to the Cisco Adaptive Security Virtual Appliance (ASAv) and Cisco Secure Firewall Threat Defense Virtual (FTDv) models. However, it was later found that this vulnerability affects all Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software platforms.&nbsp; A vulnerability in the VPN and management web servers of the Cisco Secure Firewall ASA Software and Cisco Secure FTD Software platforms could allow an unauthenticated, remote attacker to cause",
-   "cves": [
-    "CVE-2024-20260"
-   ],
-   "severity": null,
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:22.362327+00:00"
   }
  ],
- "generatedAt": "2026-12-22T02:43:56.186901+00:00"
+ "generatedAt": "2026-12-22T18:01:20.981073+00:00"
 }
