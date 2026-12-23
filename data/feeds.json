@@ -28,6 +28,35 @@
  },
  "items": [
   {
+   "vendor": "Palo Alto",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "severity": "Critical",
+   "cvss": null,
+   "thirdParty": true,
+   "firstSeen": "2026-11-05T19:57:20.301631+00:00"
+  },
+  {
+   "vendor": "Palo Alto",
+   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "severity": "Critical",
+   "cvss": null,
+   "thirdParty": true,
+   "firstSeen": "2026-11-05T19:57:20.301635+00:00"
+  },
+  {
    "vendor": "Cisco",
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
@@ -92,7 +121,7 @@
    "vendor": "Palo Alto",
    "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
    "link": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-   "published": "2026-12-18T02:00:00+00:00",
+   "published": "2026-12-18T23:35:00+00:00",
    "summary": "",
    "cves": [
     "CVE-1999-0516",
@@ -1981,20 +2010,6 @@
    "firstSeen": "2026-11-16T19:19:27.787808+00:00"
   },
   {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "published": "2026-11-09T21:00:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "severity": "Critical",
-   "cvss": null,
-   "thirdParty": true,
-   "firstSeen": "2026-11-05T19:57:20.301631+00:00"
-  },
-  {
    "vendor": "Cisco",
    "title": "Cisco Meraki Security Hardening Release: October 2026",
    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
@@ -2138,21 +2153,6 @@
    "thirdParty": false,
    "detailFetched": true,
    "firstSeen": "2026-11-05T19:57:22.362255+00:00"
-  },
-  {
-   "vendor": "Palo Alto",
-   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-109618",
-   "published": "2026-10-29T23:54:00+00:00",
-   "summary": "",
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "severity": "Critical",
-   "cvss": null,
-   "thirdParty": true,
-   "firstSeen": "2026-11-05T19:57:20.301635+00:00"
   },
   {
    "vendor": "Cisco",
@@ -3102,5 +3102,5 @@
    "firstSeen": "2026-11-05T19:57:22.362325+00:00"
   }
  ],
- "generatedAt": "2026-12-22T18:01:20.981073+00:00"
+ "generatedAt": "2026-12-23T03:26:21.894912+00:00"
 }
