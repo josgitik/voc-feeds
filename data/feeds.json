@@ -3083,24 +3083,7 @@
    "cvss": 9.8,
    "thirdParty": false,
    "firstSeen": "2026-11-05T19:57:24.474999+00:00"
-  },
-  {
-   "vendor": "Cisco",
-   "title": "Cisco Identity Services Engine Authentication Bypass Vulnerabilities",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-multiauth-bypass-sgD2HbL4?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Identity%20Services%20Engine%20Authentication%20Bypass%20Vulnerabilities%26vs_k=1",
-   "published": "2026-09-24T17:16:37+00:00",
-   "summary": "Multiple vulnerabilities in Cisco Identity Services Engine (ISE) and Cisco ISE Passive Identity Connector (ISE-PIC) could allow a remote attacker to access or manipulate data, obtain sensitive information, or cause a reload of certificate and key material on an affected device. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/cente",
-   "cves": [
-    "CVE-2026-76439",
-    "CVE-2026-76444",
-    "CVE-2026-76446",
-    "CVE-2026-76447"
-   ],
-   "severity": null,
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:22.362325+00:00"
   }
  ],
- "generatedAt": "2026-12-23T03:26:21.894912+00:00"
+ "generatedAt": "2026-12-23T19:07:20.843648+00:00"
 }
