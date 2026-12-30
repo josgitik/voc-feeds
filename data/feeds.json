@@ -3071,19 +3071,7 @@
    "cvss": null,
    "thirdParty": false,
    "firstSeen": "2026-11-05T19:57:22.362323+00:00"
-  },
-  {
-   "vendor": "Fortinet",
-   "title": "Improper limitation of a pathname to a restricted directory",
-   "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-175",
-   "published": "2026-10-01T07:00:00+00:00",
-   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] and Improper Neutralization of NULL Byte or NULL Character [CWE-158] vulnerability may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS requests.This has been reported to be exploited in the wild, customers are urged to apply the workaround below. Revised on 2026-10-07 00:00:00",
-   "cves": [],
-   "severity": null,
-   "cvss": 9.8,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:24.474999+00:00"
   }
  ],
- "generatedAt": "2026-12-24T14:55:20.811545+00:00"
+ "generatedAt": "2026-12-30T09:30:49.611305+00:00"
 }
