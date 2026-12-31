@@ -3051,27 +3051,7 @@
    "cvss": null,
    "thirdParty": false,
    "firstSeen": "2026-11-05T19:57:22.362321+00:00"
-  },
-  {
-   "vendor": "Cisco",
-   "title": "Cisco IOS XE Software Security Hardening Release: August 2026",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-iosxe-V8NMuMZJ?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20XE%20Software%20Security%20Hardening%20Release:%20August%202026%26vs_k=1",
-   "published": "2026-10-02T19:21:28+00:00",
-   "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities.&nbsp; &nbsp; These vulnerabilities were found during internal testing and are not known to be actively exploited. To assist customers in patching and streamline the disclosure process, Cisco has grouped these issues by their underlying vulnerability class &mdash; Common Weakness Enumeration (CWE) &mdash; a",
-   "cves": [
-    "CVE-2026-20267",
-    "CVE-2026-20268",
-    "CVE-2026-20269",
-    "CVE-2026-20270",
-    "CVE-2026-20271",
-    "CVE-2026-20272",
-    "CVE-2026-20273"
-   ],
-   "severity": null,
-   "cvss": null,
-   "thirdParty": false,
-   "firstSeen": "2026-11-05T19:57:22.362323+00:00"
   }
  ],
- "generatedAt": "2026-12-30T09:30:49.611305+00:00"
+ "generatedAt": "2026-12-31T21:56:12.583654+00:00"
 }
